@@ -1,16 +1,44 @@
-## Hi there 👋
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=800&color=326CE5&center=true&vCenter=true&width=680&lines=Hej%2C+I'm+Karol+Szwaj+%F0%9F%91%8B;Senior+Software+Engineer+%40+Kubermatic;Envoy+Gateway+%2B+kube-bind+maintainer;Cloud-native+networking+%26+control+planes" alt="Karol Szwaj" />
+</h1>
 
-<!--
-**cnvergence/cnvergence** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/kubermatic"><img src="https://img.shields.io/badge/@-Kubermatic-0F172A?style=flat-square&logoColor=white" alt="Kubermatic" /></a>
+  <img src="https://img.shields.io/badge/Gda%C5%84sk,%20Poland-326CE5?style=flat-square&logo=googlemaps&logoColor=white" alt="Gdańsk, Poland" />
+  <img src="https://komarev.com/ghpvc/?username=cnvergence&style=flat-square&color=326CE5&label=profile+views&base=525" alt="Profile views" />
+</p>
 
-Here are some ideas to get you started:
+---
+<p>
+  <a href="https://github.com/cnvergence">
+    <img align="center" src="https://github-stats-extended.vercel.app/api?username=cnvergence&show_icons=true&theme=solarized-dark&hide_border=true&include_all_commits=true&rank_icon=github&card_width=420" alt="stats"/>
+  </a>
+</p>
+<p>
+  <a href="https://github.com/cnvergence">
+    <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=cnvergence&hide_progress=true&langs_count=10&theme=solarized-dark&hide_border=true&card_width=420" alt="Top languages"/>
+  </a>
+</p>
+<p>
+  <a href="https://github.com/envoyproxy/gateway">
+    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=envoyproxy&repo=gateway&show_owner=true&theme=solarized-dark&hide_border=true" alt="Envoy Gateway"/>
+  </a>
+  <a href="https://github.com/kube-bind/kube-bind">
+    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=kube-bind&repo=kube-bind&show_owner=true&theme=solarized-dark&hide_border=true" alt="kube-bind"/>
+  </a>
+  <a href="https://github.com/kcp-dev/kcp">
+    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=kcp-dev&repo=kcp&show_owner=true&theme=solarized-dark&hide_border=true" alt="kube-bind"/>
+  </a>
+  <a href="https://github.com/kubernetes-sigs/gateway-api">
+    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=kubernetes-sigs&repo=gateway-api&show_owner=true&theme=solarized-dark&hide_border=true" alt="kube-bind"/>
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Reach me
+
+<p>
+  <a href="https://www.linkedin.com/in/karol-szwaj-00b559149/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://hachyderm.io/@cnvergence" rel="me"><img src="https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon" /></a>
+  <a href="https://kubernetes.slack.com"><img src="https://img.shields.io/badge/Kubernetes_Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" alt="Kubernetes Slack" /></a>
+  <a href="https://sessionize.com/cnvergence"><img src="https://img.shields.io/badge/sessionize-text?style=for-the-badge&logo=sessionize&logoColor=f5f5f5" alt="Sessionize" /></a>
+</p>
