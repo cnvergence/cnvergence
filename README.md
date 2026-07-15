@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=800&color=326CE5&center=true&vCenter=true&width=680&lines=Hej%2C+I'm+Karol+Szwaj+%F0%9F%91%8B;Senior+Software+Engineer+%40+Kubermatic;Envoy+Gateway+%2B+kube-bind+maintainer;Cloud-native+networking+%26+control+planes" alt="Karol Szwaj" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=800&color=326CE5&center=true&vCenter=true&width=680&lines=Hej%2C+I'm+Karol+Szwaj+%F0%9F%91%8B;Senior+Software+Engineer+%40+Kubermatic;Envoy+Gateway+%2B+kbind+maintainer;Cloud-native+networking+%26+control+planes" alt="Karol Szwaj" />
 </h1>
 
 <p align="center">
@@ -9,6 +9,7 @@
 </p>
 
 ---
+
 <p>
   <a href="https://github.com/cnvergence">
     <img align="center" src="https://github-stats-extended.vercel.app/api?username=cnvergence&show_icons=true&theme=solarized-dark&hide_border=true&include_all_commits=true&rank_icon=github&card_width=420" alt="stats"/>
@@ -21,16 +22,16 @@
 </p>
 <p>
   <a href="https://github.com/envoyproxy/gateway">
-    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=envoyproxy&repo=gateway&show_owner=true&theme=solarized-dark&hide_border=true" alt="Envoy Gateway"/>
+    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=envoyproxy&repo=gateway&show_owner=true&theme=solarized-dark&hide_border=true&description_lines_count=3" alt="Envoy Gateway"/>
   </a>
   <a href="https://github.com/kube-bind/kube-bind">
-    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=kube-bind&repo=kube-bind&show_owner=true&theme=solarized-dark&hide_border=true" alt="kube-bind"/>
+    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=kube-bind&repo=kube-bind&show_owner=true&theme=solarized-dark&hide_border=true&description_lines_count=3" alt="kube-bind"/>
   </a>
   <a href="https://github.com/kcp-dev/kcp">
-    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=kcp-dev&repo=kcp&show_owner=true&theme=solarized-dark&hide_border=true" alt="kube-bind"/>
+    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=kcp-dev&repo=kcp&show_owner=true&theme=solarized-dark&hide_border=true&description_lines_count=3" alt="kube-bind"/>
   </a>
   <a href="https://github.com/kubernetes-sigs/gateway-api">
-    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=kubernetes-sigs&repo=gateway-api&show_owner=true&theme=solarized-dark&hide_border=true" alt="kube-bind"/>
+    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=kubernetes-sigs&repo=gateway-api&show_owner=true&theme=solarized-dark&hide_border=true&description_lines_count=3" alt="kube-bind"/>
   </a>
 </p>
 
