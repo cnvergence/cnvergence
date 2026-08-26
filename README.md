@@ -9,7 +9,6 @@
 </p>
 
 ---
-
 <p>
   <a href="https://github.com/cnvergence">
     <img align="center" src="https://github-stats-extended.vercel.app/api?username=cnvergence&show_icons=true&theme=solarized-dark&hide_border=true&include_all_commits=true&rank_icon=github&card_width=420" alt="stats"/>
@@ -33,6 +32,15 @@
   <a href="https://github.com/kubernetes-sigs/gateway-api">
     <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=kubernetes-sigs&repo=gateway-api&show_owner=true&theme=solarized-dark&hide_border=true&description_lines_count=3" alt="kube-bind"/>
   </a>
+</p>
+
+<p align="left">
+  <a href="https://github.com/cnvergence">
+    <img align="center" src="https://devstats.app/?username=cnvergence&theme=dark" alt="stats"/>
+  </a>
+</p> 
+<p>
+  <a href="https://contribcard.cncf.io/cnvergence"><img src="https://img.shields.io/badge/ContribCard-View-blue?style=for-the-badge&logo=contribcard&logoColor=f5f5f5" alt="Sessionize" /></a>
 </p>
 
 ### Reach me
